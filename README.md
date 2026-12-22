@@ -78,7 +78,7 @@
 | 代订阅 / 代充 | 不想准备卡 | 通常要交出账号登录凭据，续费和退款看平台条款 |
 | 共享号 | 想分摊成本 | 代码和项目对他人可见，账号可能被限制使用 |
 
-以 Pink Card 为例：运营方 Pink Wallet Technology Inc. 是加拿大本地金融科技公司，持加拿大 FINTRAC MSB 登记（C100001073，可在 [FINTRAC 官方名录](https://fintrac-canafe.canada.ca/msb-esm/reg-eng) 查询），PinkWallet 有 [iOS App](https://apps.apple.com/us/app/id6756553472)。在 [pinkcard.cc](https://pinkcard.cc/) 选面值、支付宝扫码付款，不用注册账户，约 1–2 分钟卡号、有效期、CVV 发到邮箱；不够了在同一张卡上续充，付款后 5–10 分钟内到卡，卡号不变，账单页里不用重新绑。
+以 Pink Card 为例：运营方 Pink Wallet Technology Inc. 是加拿大本地金融科技公司，持加拿大 FINTRAC MSB 登记（C100001073，可在 [FINTRAC 官方名录](https://fintrac-canafe.canada.ca/msb-esm/reg-eng) 查询），PinkWallet 有 [iOS App](https://apps.apple.com/us/app/id6756553472)。在 [pinkcard.cc](https://pinkcard.cc/?s=github&c=gh04) 选面值、支付宝扫码付款，不用注册账户，约 1–2 分钟卡号、有效期、CVV 发到邮箱；不够了在同一张卡上续充，付款后 5–10 分钟内到卡，卡号不变，账单页里不用重新绑。
 
 - 费用：开卡费 $10 + 服务费 3%（按「面值 + $10」算），面值最低 $50；支付宝（人民币）付款另加 3% 通道费；月费 $2.50，每月 1 号从余额扣；每笔扣款 $1，失败也收（失败的每卡每月最多收 3 笔）；续充 $5 + 5%（按「续充额 + $5」算）。
 - 按这套费用，订阅卡每月至少要留「月价 + $1 + $2.50」：老 Pro / 新 Premium 约 $24–34 加税，$50 面值够一个月；老 Pro+ 选 $110；新 Super、Ultra 选 $110 / $220 并按税再多留。
@@ -87,7 +87,7 @@
 ## 常见问题
 
 **卡上看到 CURSOR USAGE MID DEC 是什么扣款？**
-老套餐的按量计费账单：月内用量超出套餐包含的部分，按 API 价事后单独扣。不想再扣就去 cursor.com/dashboard 关掉按量计费或设上限。更多案例见 [Cursor 续费失败怎么办](https://pinkcard.cc/ai-tips/cursor-payment-failed/)。
+老套餐的按量计费账单：月内用量超出套餐包含的部分，按 API 价事后单独扣。不想再扣就去 cursor.com/dashboard 关掉按量计费或设上限。更多案例见 [Cursor 续费失败怎么办](https://pinkcard.cc/ai-tips/cursor-payment-failed/?s=github&c=gh04)。
 
 **Cursor Pro 现在还能按 $20 续费吗？**
 能。官方写明老套餐的价格和权益不变，除非你自己切换或取消；老套餐之间（比如 Pro 换 Pro+）互换也不算切换。
