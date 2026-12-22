@@ -1,3 +1,5 @@
+> 📚 本文精简版与其他 AI 订阅付款教程见合集站 [AI 订阅海外付款教程](https://shiqi446-blip.github.io/)（本篇：[网页版](https://shiqi446-blip.github.io/cursor-grok-build-payment/)）
+
 # Cursor 改名 Grok Build 后怎么付款、续费失败怎么办：新套餐在 grok.com，老 Pro 仍在 cursor.com 换卡（2026-12 复查）
 
 > 核实日期：2026-12-21（北京时间）。价格、规则以 [grok.com/pricing](https://grok.com/pricing) 和 [Grok 帮助中心](https://grok.com/help/account-and-billing/billing) 为准，可能随时调整。
